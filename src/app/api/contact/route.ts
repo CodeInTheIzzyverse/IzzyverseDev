@@ -9,7 +9,7 @@ import { resolveProtectedEmail } from '@/lib/utils/email';
 
 export const runtime = 'nodejs';
 
-const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
 const VALID_INTENTS: readonly ContactIntent[] = [
   'hiring',
   'freelance',

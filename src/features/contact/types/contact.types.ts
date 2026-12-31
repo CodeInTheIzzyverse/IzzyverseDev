@@ -14,6 +14,7 @@ export interface ContactApiResponse {
   ok: boolean;
   id?: string;
   code?: string;
+  fields?: string[];
   message?: string;
   fallbackToMailto?: boolean;
 }

@@ -10,7 +10,7 @@ import type {
   ContactSubmitState,
 } from '../types/contact.types';
 
-export const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+export const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
 
 export const useContactForm = () => {
   const [intent, setIntent] = useState<ContactIntent>('hiring');
@@ -68,6 +68,34 @@ export const useContactForm = () => {
           return;
         }
 
+        // If the backend or email provider flags specific invalid fields, keep the form open
+        // and highlight the exact input so the user can fix it directly.
+        if (data.code === 'VALIDATION_ERROR' && Array.isArray(data.fields) && data.fields.length > 0) {
+          data.fields.forEach((field) => {
+            if (field === 'name' || field === 'email' || field === 'message') {
+              form.setError(field, {
+                type: 'server',
+                message: data.message ?? 'Invalid value',
+              });
+            }
+          });
+          setSubmitState('idle');
+          return;
+        }
+
+        if (
+          data.code === 'PROVIDER_ERROR' &&
+          typeof data.message === 'string' &&
+          /reply_to|email/i.test(data.message)
+        ) {
+          form.setError('email', {
+            type: 'server',
+            message: data.message,
+          });
+          setSubmitState('idle');
+          return;
+        }
+
         console.error('[contact] Delivery failed:', response.status, data);
         setErrorDetail(data.message ?? `HTTP ${response.status}`);
         setSubmitState('error');
@@ -77,7 +105,7 @@ export const useContactForm = () => {
         setSubmitState('error');
       }
     },
-    [intent],
+    [form, intent],
   );
 
   const handleOpenMailClient = useCallback(() => {
