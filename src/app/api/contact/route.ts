@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
-import { z } from 'zod';
+import type { ContactIntent } from '@/features/contact/types/contact.types';
 import {
   buildContactEmailHtml,
   buildContactEmailText,
@@ -9,22 +9,30 @@ import { resolveProtectedEmail } from '@/lib/utils/email';
 
 export const runtime = 'nodejs';
 
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const VALID_INTENTS: readonly ContactIntent[] = [
+  'hiring',
+  'freelance',
+  'collaboration',
+];
+
 const stripEnvQuotes = (value?: string): string =>
   (value ?? '').trim().replace(/^["']|["']$/g, '').trim();
 
-const contactRequestSchema = z.object({
-  intent: z.enum(['hiring', 'freelance', 'collaboration']).default('hiring'),
-  name: z.string().trim().min(2).max(120),
-  email: z.string().trim().email().max(180),
-  company: z.string().trim().max(120).optional().default(''),
-  message: z.string().trim().min(10).max(4000),
-  website: z.string().max(200).optional().default(''),
-});
+const asTrimmedString = (value: unknown): string =>
+  typeof value === 'string' ? value.trim() : '';
 
 export async function POST(request: Request) {
-  let body: unknown;
+  let raw: Record<string, unknown>;
   try {
-    body = await request.json();
+    const parsed = await request.json();
+    if (!parsed || typeof parsed !== 'object') {
+      return NextResponse.json(
+        { ok: false, code: 'INVALID_JSON', message: 'Invalid JSON payload.' },
+        { status: 400 },
+      );
+    }
+    raw = parsed as Record<string, unknown>;
   } catch {
     return NextResponse.json(
       { ok: false, code: 'INVALID_JSON', message: 'Invalid JSON payload.' },
@@ -32,24 +40,41 @@ export async function POST(request: Request) {
     );
   }
 
-  const parsed = contactRequestSchema.safeParse(body);
-  if (!parsed.success) {
-    console.error('[api/contact] Validation failed:', parsed.error.flatten());
+  const rawIntent = asTrimmedString(raw.intent) as ContactIntent;
+  const intent: ContactIntent = VALID_INTENTS.includes(rawIntent)
+    ? rawIntent
+    : 'hiring';
+  const name = asTrimmedString(raw.name);
+  const email = asTrimmedString(raw.email);
+  const company = asTrimmedString(raw.company).slice(0, 120);
+  const message = asTrimmedString(raw.message);
+  const website = asTrimmedString(raw.website);
+
+  // Silent honeypot trap for automated spam bots
+  if (website.length > 0) {
+    return NextResponse.json({ ok: true });
+  }
+
+  const invalidFields: string[] = [];
+  if (name.length < 2 || name.length > 120) invalidFields.push('name');
+  if (!EMAIL_REGEX.test(email) || email.length > 180) invalidFields.push('email');
+  if (message.length < 10 || message.length > 4000) invalidFields.push('message');
+
+  if (invalidFields.length > 0) {
+    console.error('[api/contact] Validation failed for fields:', invalidFields, {
+      nameLen: name.length,
+      emailValid: EMAIL_REGEX.test(email),
+      messageLen: message.length,
+    });
     return NextResponse.json(
       {
         ok: false,
         code: 'VALIDATION_ERROR',
-        message: 'Please review the required fields.',
+        fields: invalidFields,
+        message: `Invalid fields: ${invalidFields.join(', ')}`,
       },
       { status: 400 },
     );
-  }
-
-  const { intent, name, email, company, message, website } = parsed.data;
-
-  // Silent honeypot trap for automated spam bots
-  if (website && website.trim().length > 0) {
-    return NextResponse.json({ ok: true });
   }
 
   const apiKey = stripEnvQuotes(process.env.RESEND_API_KEY);
