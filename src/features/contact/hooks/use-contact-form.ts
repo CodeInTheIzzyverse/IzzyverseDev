@@ -16,6 +16,7 @@ export const useContactForm = () => {
   const [intent, setIntent] = useState<ContactIntent>('hiring');
   const [submitState, setSubmitState] = useState<ContactSubmitState>('idle');
   const [submittedPayload, setSubmittedPayload] = useState<ContactFormValues | null>(null);
+  const [errorDetail, setErrorDetail] = useState<string | null>(null);
 
   const form = useForm<ContactFormValues>({
     defaultValues: {
@@ -30,6 +31,7 @@ export const useContactForm = () => {
   const onSubmit = useCallback(
     async (values: ContactFormValues) => {
       setSubmitState('submitting');
+      setErrorDetail(null);
       setSubmittedPayload(values);
 
       try {
@@ -38,28 +40,40 @@ export const useContactForm = () => {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             intent,
-            name: values.name,
-            email: values.email,
-            company: values.company,
-            message: values.message,
-            website: values.website,
+            name: values.name.trim(),
+            email: values.email.trim(),
+            company: values.company.trim(),
+            message: values.message.trim(),
+            website: values.website ?? '',
           }),
         });
 
-        const data = (await response.json()) as ContactApiResponse;
+        let data: ContactApiResponse | null = null;
+        try {
+          data = (await response.json()) as ContactApiResponse;
+        } catch {
+          console.error('[contact] Non-JSON response from /api/contact:', response.status);
+          setErrorDetail(`HTTP ${response.status}`);
+          setSubmitState('error');
+          return;
+        }
 
         if (response.ok && data.ok) {
           setSubmitState('sent');
           return;
         }
 
-        if (data.fallbackToMailto) {
+        if (data.code === 'MISSING_API_KEY') {
           setSubmitState('fallback');
           return;
         }
 
+        console.error('[contact] Delivery failed:', response.status, data);
+        setErrorDetail(data.message ?? `HTTP ${response.status}`);
         setSubmitState('error');
-      } catch {
+      } catch (err) {
+        console.error('[contact] Network error:', err);
+        setErrorDetail(err instanceof Error ? err.message : 'Network error');
         setSubmitState('error');
       }
     },
@@ -81,6 +95,7 @@ export const useContactForm = () => {
   const handleResetForm = useCallback(() => {
     setSubmittedPayload(null);
     setSubmitState('idle');
+    setErrorDetail(null);
     form.reset();
   }, [form]);
 
@@ -89,6 +104,7 @@ export const useContactForm = () => {
     setIntent,
     submitState,
     submittedPayload,
+    errorDetail,
     form,
     onSubmit,
     handleOpenMailClient,

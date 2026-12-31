@@ -12,6 +12,8 @@ export type ContactSubmitState = 'idle' | 'submitting' | 'sent' | 'fallback' | '
 
 export interface ContactApiResponse {
   ok: boolean;
+  id?: string;
+  code?: string;
   message?: string;
   fallbackToMailto?: boolean;
 }

@@ -188,7 +188,7 @@ export const ContactView = () => {
                     aria-invalid={Boolean(errors.name)}
                     {...register('name', {
                       required: t('form.errors.name'),
-                      minLength: { value: 2, message: t('form.errors.name') },
+                      validate: (v) => v.trim().length >= 2 || t('form.errors.name'),
                     })}
                   />
                   {errors.name && (
@@ -236,7 +236,7 @@ export const ContactView = () => {
                   aria-invalid={Boolean(errors.message)}
                   {...register('message', {
                     required: t('form.errors.message'),
-                    minLength: { value: 15, message: t('form.errors.message') },
+                    validate: (v) => v.trim().length >= 15 || t('form.errors.message'),
                   })}
                 />
                 {errors.message && (
