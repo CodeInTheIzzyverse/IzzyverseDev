@@ -1,0 +1,36 @@
+﻿{
+    "about":  {
+                  "eyebrow":  "Trayectoria y universo",
+                  "title":  "Isabela Bedoya Gaviria",
+                  "lead":  "Ingeniera full stack en formación desde Medellín, Colombia. Combino bases sólidas de ingeniería de software en la Universidad de Antioquia y CENSA con curiosidad visual, videojuegos y producción musical.",
+                  "storyTitle":  "Cómo trabajo",
+                  "storyBody":  "Me importa tanto la legibilidad de una arquitectura por capas o un contrato REST como la respuesta táctil de un botón en mobile. Prefiero soluciones claras, tipadas, probadas y pensadas para durar antes que complejidad innecesaria.",
+                  "experienceSection":  {
+                                            "eyebrow":  "01. Experiencia",
+                                            "title":  "Experiencia laboral",
+                                            "subtitle":  "Trabajo real con clientes, automatizaciones y desarrollo web de punta a punta.",
+                                            "visitSite":  "Visitar sitio"
+                                        },
+                  "educationSection":  {
+                                           "eyebrow":  "02. Educación",
+                                           "title":  "Formación académica",
+                                           "subtitle":  "Combinando bases sólidas de ingeniería de sistemas con ejecución técnica aplicada."
+                                       },
+                  "certificationsSection":  {
+                                                "eyebrow":  "03. Certificaciones",
+                                                "title":  "Credenciales verificables",
+                                                "subtitle":  "Abre cualquiera de los certificados para inspeccionar o descargar su vista previa en formato PDF.",
+                                                "viewPdf":  "Ver PDF",
+                                                "downloadPdf":  "Descargar PDF",
+                                                "closePdf":  "Cerrar visor",
+                                                "previewNotice":  "Vista previa PDF generada localmente como ficha documental lista para ser reemplazada por el archivo PDF oficial emitido por la plataforma."
+                                            },
+                  "musicSection":  {
+                                       "eyebrow":  "04. Faceta creativa",
+                                       "title":  "EuroWave Nights \u0026 Late Passenger",
+                                       "body":  "Fuera del editor de código produzco música electrónica bajo el personaje anónimo Late Passenger dentro del universo EuroWave Nights: una atmósfera retro, pixel art, luces neón y texturas lo-fi nocturnas.",
+                                       "status":  "Portafolio musical actualmente en construcción",
+                                       "cta":  "Visitar EuroWave Nights"
+                                   }
+              }
+}

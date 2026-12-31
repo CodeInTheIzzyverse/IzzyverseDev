@@ -1,0 +1,21 @@
+{
+  "links": {
+    "eyebrow": "Centro de enlaces · Izzyverse.dev",
+    "tagline": "Ingeniera Full-Stack desde Medellín, Colombia. Todos mis canales oficiales en un solo lugar.",
+    "primarySection": "Contacto directo",
+    "socialSection": "Código, redes y comunidad",
+    "creativeSection": "Universo musical",
+    "actions": {
+      "whatsapp": "Escribir por WhatsApp",
+      "whatsappSub": "Respuesta rápida para proyectos y oportunidades",
+      "email": "Copiar correo",
+      "emailCopied": "¡Correo copiado al portapapeles!",
+      "emailFailed": "No se pudo copiar automáticamente",
+      "portfolio": "Explorar portafolio web",
+      "portfolioSub": "Proyectos, arquitectura, stack y experiencia",
+      "kofi": "Apoyar en Ko-fi",
+      "eurowave": "EuroWave Nights · Late Passenger",
+      "eurowaveSub": "Música electrónica retro, pixel art y lo-fi"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+﻿{
+    "metadata":  {
+                     "title":  "Izzyverse.dev — Isabela Bedoya Gaviria | Full Stack Engineer",
+                     "description":  "Portfolio of Isabela Bedoya Gaviria (Izzyverse.dev), full stack engineer in Medellín. React, Next.js, NestJS, and Spring Boot projects.",
+                     "projectsTitle":  "Projects — Izzyverse.dev",
+                     "projectsDescription":  "Filterable full stack engineering catalog by stack or quick proof: Lectuaria, Microservices Booking Platform, Armoniq, and EuroWave Nights.",
+                     "aboutTitle":  "About — Izzyverse.dev",
+                     "aboutDescription":  "Experience at KeyvanTI, education at Universidad de Antioquia and CENSA, certifications with PDF preview, and EuroWave Nights.",
+                     "contactTitle":  "Contact — Izzyverse.dev",
+                     "contactDescription":  "Reach Isabela Bedoya Gaviria for full-time roles, internships, freelance projects, or technical collaborations.",
+                     "gameTitle":  "Scouter Run — Izzyverse.dev",
+                     "gameDescription":  "Help the penguin with a scouter dodge bugs, ice rocks, and arctic drones in this retro snowy mini-game.",
+                     "linksTitle":  "Links — Izzyverse.dev",
+                     "linksDescription":  "All official links for Isabela Bedoya Gaviria (Izzyverse.dev): WhatsApp, email, GitHub, LinkedIn, social profiles, Ko-fi, and EuroWave Nights."
+                 },
+    "nav":  {
+                "home":  "Home",
+                "projects":  "Projects",
+                "about":  "About",
+                "contact":  "Contact",
+                "links":  "Links",
+                "menu":  "Menu",
+                "close":  "Close",
+                "cta":  "Let\u0027s talk",
+                "languageLabel":  "Switch language",
+                "mobileNavLabel":  "Primary navigation",
+                "skipToContent":  "Skip to content"
+            },
+    "footer":  {
+                   "tagline":  "Full stack engineering from Medellín, Colombia.",
+                   "quickLinks":  "Navigation",
+                   "connect":  "Connect",
+                   "privacy":  "Privacy \u0026 data notice",
+                   "rights":  "MIT License · Izzyverse.dev"
+               },
+    "legal":  {
+                  "title":  "Privacy \u0026 data notice",
+                  "close":  "Got it",
+                  "sections":  [
+                                   {
+                                       "heading":  "Cookies \u0026 analytics",
+                                       "body":  "This portfolio does not set advertising cookies, tracking pixels, or invasive third-party analytics."
+                                   },
+                                   {
+                                       "heading":  "Local browser storage",
+                                       "body":  "localStorage is used exclusively to persist your personal high scores in the error and 404 mini-games. It never leaves your device."
+                                   },
+                                   {
+                                       "heading":  "Contact form handling",
+                                       "body":  "Form entries are validated locally in the browser and prepared for your preferred email client. No message data is sold or forwarded to third parties."
+                                   },
+                                   {
+                                       "heading":  "Source license",
+                                       "body":  "Original portfolio code and architecture are released under the MIT License. The penguin-with-scouter visual identity belongs to Izzyverse.dev."
+                                   }
+                               ]
+              },
+    "states":  {
+                   "loadingLabel":  "Loading Izzyverse sector...",
+                   "loadingTip":  "Tap a voxel block while the page loads",
+                   "loadingClicks":  "Blocks toggled: {count}",
+                   "notFound":  {
+                                    "code":  "404",
+                                    "title":  "Off the map",
+                                    "subtitle":  "The penguin checked its scouter and this route does not exist. Dodge rocks, bugs, and drones while picking your way back.",
+                                    "homeCta":  "Back to home",
+                                    "projectsCta":  "View projects",
+                                    "gameTitle":  "Scouter Run",
+                                    "gameHint":  "Press Space or tap to jump",
+                                    "start":  "Play",
+                                    "restart":  "Try again",
+                                    "score":  "Score",
+                                    "best":  "Best",
+                                    "gameOver":  "Hit an obstacle!"
+                                },
+                   "error":  {
+                                 "code":  "500",
+                                 "title":  "Unexpected glitch",
+                                 "subtitle":  "Something tripped inside this view. Retry safely or squash a few voxel bugs while things reset.",
+                                 "retry":  "Try again",
+                                 "homeCta":  "Go home",
+                                 "gameTitle":  "Bug Squasher",
+                                 "gameHint":  "Tap the bugs before they vanish",
+                                 "start":  "Start round",
+                                 "restart":  "Play again",
+                                 "score":  "Squashed",
+                                 "timeLeft":  "Time",
+                                 "best":  "Best",
+                                 "done":  "Sector cleared!"
+                             }
+               }
+}

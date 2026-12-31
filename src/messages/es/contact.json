@@ -1,0 +1,70 @@
+﻿{
+    "contact":  {
+                    "eyebrow":  "Canales directos",
+                    "title":  "Conectemos",
+                    "subtitle":  "Selecciona el motivo de tu mensaje para enfocar la conversación desde el primer momento.",
+                    "intentLabel":  "¿Cuál es el objetivo?",
+                    "intents":  {
+                                    "hiring":  {
+                                                   "title":  "Contratación / Prácticas",
+                                                   "description":  "Vacantes full-time, junior/semi-senior o semestre de industria."
+                                               },
+                                    "freelance":  {
+                                                      "title":  "Proyecto Freelance",
+                                                      "description":  "Desarrollo web, APIs, e-commerce o landing page a medida."
+                                                  },
+                                    "collaboration":  {
+                                                          "title":  "Colaboración",
+                                                          "description":  "Open source, charlas, comunidades o proyectos creativos."
+                                                      }
+                                },
+                    "form":  {
+                                 "nameLabel":  "Tu nombre",
+                                 "namePlaceholder":  "Ej. Camila Torres",
+                                 "emailLabel":  "Correo de contacto",
+                                 "emailPlaceholder":  "nombre@empresa.com",
+                                 "companyLabel":  "Empresa u organización (opcional)",
+                                 "companyPlaceholder":  "Ej. Estudio Digital",
+                                 "messageLabel":  "Cuéntame sobre el reto o la vacante",
+                                 "messagePlaceholderHiring":  "Comparte el rol, modalidad, stack y rango estimado...",
+                                 "messagePlaceholderFreelance":  "Cuéntame alcance, tiempos ideales y referencias...",
+                                 "messagePlaceholderCollaboration":  "Comparte la idea, repo o comunidad con la que quieres sumar...",
+                                 "submit":  "Enviar mensaje",
+                                 "sending":  "Enviando...",
+                                 "privacyHint":  "No se usan cookies de rastreo ni se almacenan tus datos en servidores externos.",
+                                 "successTitle":  "¡Mensaje listo!",
+                                 "successBody":  "Tu solicitud quedó validada. Puedes abrir tu cliente de correo con el mensaje prellenado o copiar mi dirección de forma segura.",
+                                 "openMailApp":  "Abrir app de correo",
+                                 "sendAnother":  "Escribir otro mensaje",
+                                 "errors":  {
+                                                "name":  "Escribe al menos 2 caracteres.",
+                                                "email":  "Ingresa un correo electrónico válido.",
+                                                "message":  "Cuéntame al menos 15 caracteres para poder responderte mejor."
+                                            },
+                                 "sentTitle":  "¡Mensaje enviado!",
+                                 "sentBody":  "Recibí tu mensaje correctamente en mi bandeja de entrada. Te responderé lo antes posible.",
+                                 "serverErrorTitle":  "No se pudo enviar automáticamente",
+                                 "serverErrorBody":  "Hubo un problema temporal con el servicio de correo. Puedes abrir tu app de correo con el mensaje prellenado o copiar mi dirección."
+                             },
+                    "emailCard":  {
+                                      "title":  "Correo directo",
+                                      "description":  "Copia mi correo con un solo clic para escribirme directamente desde tu cliente preferido.",
+                                      "copyButton":  "Copiar correo",
+                                      "copiedButton":  "¡Correo copiado!",
+                                      "copyFailed":  "No se pudo copiar automáticamente"
+                                  },
+                    "linksTitle":  "Redes y enlaces oficiales",
+                    "linkLabels":  {
+                                       "linkedin":  "LinkedIn",
+                                       "githubPersonal":  "GitHub personal",
+                                       "githubUniversity":  "GitHub universitario",
+                                       "whatsapp":  "WhatsApp",
+                                       "youtube":  "YouTube",
+                                       "instagram":  "Instagram",
+                                       "facebook":  "Facebook",
+                                       "discord":  "Discord",
+                                       "kofi":  "Ko-fi",
+                                       "eurowave":  "EuroWave Nights (Música)"
+                                   }
+                }
+}

@@ -1,0 +1,50 @@
+﻿{
+    "home":  {
+                 "kicker":  "Medellín, Colombia · Open to full-time, freelance \u0026 internships",
+                 "headline":  "Full-Stack Engineer",
+                 "subheading":  "I\u0027m Isabela Bedoya Gaviria. I build crisp, accessible frontend interfaces alongside clean APIs, solid databases, and cloud deployments.",
+                 "primaryCta":  "Explore projects",
+                 "secondaryCta":  "Get in touch",
+                 "playGameCta":  "Play Scouter Run",
+                 "avatarHintDesktop":  "Move cursor · Drag to rotate",
+                 "avatarHintMobile":  "Swipe with your finger to rotate",
+                 "avatarReset":  "Center",
+                 "metrics":  {
+                                 "stackLabel":  "Core technologies",
+                                 "stackValue":  "19+",
+                                 "projectsLabel":  "Featured projects",
+                                 "projectsValue":  "4",
+                                 "certsLabel":  "Certifications",
+                                 "certsValue":  "5",
+                                 "semesterLabel":  "UdeA · Systems Eng.",
+                                 "semesterValue":  "9th sem"
+                             },
+                 "stackSection":  {
+                                      "eyebrow":  "01. Technical stack",
+                                      "title":  "Filtered core toolkit",
+                                      "subtitle":  "Technologies I use daily to move from database modeling to continuous deployment.",
+                                      "filters":  {
+                                                      "all":  "All",
+                                                      "languages":  "Languages",
+                                                      "frameworks":  "Frameworks",
+                                                      "databases":  "Databases",
+                                                      "cloud":  "Cloud",
+                                                      "tools":  "Tools"
+                                                  }
+                                  },
+                 "projectsSection":  {
+                                         "eyebrow":  "02. Featured work",
+                                         "title":  "Projects with clear architecture",
+                                         "subtitle":  "Layered backends, microservices, and modular e-commerce built with maintainability in mind.",
+                                         "viewAll":  "View full catalog",
+                                         "viewDetails":  "Inspect details \u0026 repos"
+                                     },
+                 "ctaSection":  {
+                                    "eyebrow":  "03. Next level",
+                                    "title":  "Ready to build your next product?",
+                                    "subtitle":  "Open to full-time engineering roles, industry semester internships, technical collaborations, and well-scoped freelance work.",
+                                    "primaryButton":  "Start a conversation",
+                                    "secondaryButton":  "Copy email"
+                                }
+             }
+}

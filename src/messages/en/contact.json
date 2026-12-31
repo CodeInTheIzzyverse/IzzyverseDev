@@ -1,0 +1,70 @@
+﻿{
+    "contact":  {
+                    "eyebrow":  "Direct channels",
+                    "title":  "Let\u0027s connect",
+                    "subtitle":  "Choose what brings you here so we can focus the conversation right away.",
+                    "intentLabel":  "What is your goal?",
+                    "intents":  {
+                                    "hiring":  {
+                                                   "title":  "Hiring / Internship",
+                                                   "description":  "Full-time engineering roles or industry semester internships."
+                                               },
+                                    "freelance":  {
+                                                      "title":  "Freelance Project",
+                                                      "description":  "Custom web apps, APIs, e-commerce, or high-craft sites."
+                                                  },
+                                    "collaboration":  {
+                                                          "title":  "Collaboration",
+                                                          "description":  "Open source, talks, communities, or creative experiments."
+                                                      }
+                                },
+                    "form":  {
+                                 "nameLabel":  "Your name",
+                                 "namePlaceholder":  "e.g. Alex Rivera",
+                                 "emailLabel":  "Reply email",
+                                 "emailPlaceholder":  "name@company.com",
+                                 "companyLabel":  "Company or team (optional)",
+                                 "companyPlaceholder":  "e.g. Northstar Studio",
+                                 "messageLabel":  "Tell me about the role or project",
+                                 "messagePlaceholderHiring":  "Share the role, location/remote mode, stack, and timeline...",
+                                 "messagePlaceholderFreelance":  "Share scope, target dates, and any helpful references...",
+                                 "messagePlaceholderCollaboration":  "Share the idea, repository, or community context...",
+                                 "submit":  "Send message",
+                                 "sending":  "Sending...",
+                                 "privacyHint":  "No tracking cookies are used and your data is never stored on third-party servers.",
+                                 "successTitle":  "Message ready!",
+                                 "successBody":  "Your brief passed validation. Open your mail client with the pre-filled message or copy my protected address safely.",
+                                 "openMailApp":  "Open email app",
+                                 "sendAnother":  "Write another message",
+                                 "errors":  {
+                                                "name":  "Please enter at least 2 characters.",
+                                                "email":  "Please enter a valid email address.",
+                                                "message":  "Share at least 15 characters so I can respond meaningfully."
+                                            },
+                                 "sentTitle":  "Message sent!",
+                                 "sentBody":  "Your message landed safely in my inbox. I\u0027ll get back to you as soon as possible.",
+                                 "serverErrorTitle":  "Could not send automatically",
+                                 "serverErrorBody":  "There was a temporary issue with the mail service. You can open your email app with the pre-filled message or copy my address directly."
+                             },
+                    "emailCard":  {
+                                      "title":  "Direct email",
+                                      "description":  "Copy my email address with one click to write directly from your preferred mail app.",
+                                      "copyButton":  "Copy email",
+                                      "copiedButton":  "Email copied!",
+                                      "copyFailed":  "Could not copy automatically"
+                                  },
+                    "linksTitle":  "Official profiles \u0026 links",
+                    "linkLabels":  {
+                                       "linkedin":  "LinkedIn",
+                                       "githubPersonal":  "Personal GitHub",
+                                       "githubUniversity":  "University GitHub",
+                                       "whatsapp":  "WhatsApp",
+                                       "youtube":  "YouTube",
+                                       "instagram":  "Instagram",
+                                       "facebook":  "Facebook",
+                                       "discord":  "Discord",
+                                       "kofi":  "Ko-fi",
+                                       "eurowave":  "EuroWave Nights (Music)"
+                                   }
+                }
+}

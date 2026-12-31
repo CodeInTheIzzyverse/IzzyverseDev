@@ -1,0 +1,21 @@
+{
+  "links": {
+    "eyebrow": "Link hub · Izzyverse.dev",
+    "tagline": "Full-Stack Engineer from Medellín, Colombia. All my official channels in one place.",
+    "primarySection": "Direct contact",
+    "socialSection": "Code, socials & community",
+    "creativeSection": "Music universe",
+    "actions": {
+      "whatsapp": "Message on WhatsApp",
+      "whatsappSub": "Quick reply for projects and opportunities",
+      "email": "Copy email",
+      "emailCopied": "Email copied to clipboard!",
+      "emailFailed": "Could not copy automatically",
+      "portfolio": "Explore web portfolio",
+      "portfolioSub": "Projects, architecture, stack & experience",
+      "kofi": "Support on Ko-fi",
+      "eurowave": "EuroWave Nights · Late Passenger",
+      "eurowaveSub": "Retro electronic music, pixel art & lo-fi"
+    }
+  }
+}

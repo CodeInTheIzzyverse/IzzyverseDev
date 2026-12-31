@@ -1,0 +1,36 @@
+﻿{
+    "projects":  {
+                     "eyebrow":  "Catálogo de ingeniería",
+                     "title":  "Proyectos y pruebas rápidas",
+                     "subtitle":  "Filtra por tecnología o tipo de evidencia (demo en vivo, documentación/especificación o API backend). Haz clic en cualquier tarjeta para abrir enlaces y arquitectura.",
+                     "filterByStack":  "Por stack",
+                     "filterByProof":  "Prueba rápida",
+                     "allStacks":  "Todo el stack",
+                     "proofFilters":  {
+                                          "all":  "Todos",
+                                          "demo":  "Live Demo",
+                                          "docs":  "Docs / Spec",
+                                          "api":  "Backend / API"
+                                      },
+                     "resetFilters":  "Limpiar filtros",
+                     "emptyTitle":  "Sin proyectos con esta combinación",
+                     "emptyDescription":  "Prueba cambiando el filtro de tecnología o el tipo de prueba rápida.",
+                     "status":  {
+                                    "shipped":  "Completado",
+                                    "active":  "Activo",
+                                    "building":  "En construcción",
+                                    "paused":  "Completado · DB pausada"
+                                },
+                     "modal":  {
+                                   "overview":  "Descripción general",
+                                   "architecture":  "Decisiones y arquitectura",
+                                   "stack":  "Tecnologías",
+                                   "links":  "Enlaces y repositorios",
+                                   "close":  "Cerrar modal",
+                                   "liveDemo":  "Abrir demo",
+                                   "adminPanel":  "Abrir panel admin",
+                                   "repoNote":  "Los enlaces a código apuntan a los perfiles y despliegues oficiales verificados."
+                               },
+                     "resultsCount":  "{count, plural, one {# proyecto} other {# proyectos}}"
+                 }
+}

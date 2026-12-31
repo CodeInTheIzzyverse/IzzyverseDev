@@ -1,0 +1,36 @@
+﻿{
+    "about":  {
+                  "eyebrow":  "Background \u0026 side worlds",
+                  "title":  "Isabela Bedoya Gaviria",
+                  "lead":  "Full stack engineer in training based in Medellín, Colombia. I pair Systems Engineering rigor at Universidad de Antioquia and CENSA with visual curiosity, games, and music production.",
+                  "storyTitle":  "How I build",
+                  "storyBody":  "I care as much about the clarity of a layered backend or REST contract as the tactile responsiveness of a mobile interface. I prefer well-typed, testable, maintainable solutions over unnecessary complexity.",
+                  "experienceSection":  {
+                                            "eyebrow":  "01. Experience",
+                                            "title":  "Work experience",
+                                            "subtitle":  "Real client delivery spanning custom web builds, e-commerce, and workflow automations.",
+                                            "visitSite":  "Visit website"
+                                        },
+                  "educationSection":  {
+                                           "eyebrow":  "02. Education",
+                                           "title":  "Academic track",
+                                           "subtitle":  "Blending formal systems engineering foundations with hands-on technical delivery."
+                                       },
+                  "certificationsSection":  {
+                                                "eyebrow":  "03. Certifications",
+                                                "title":  "Verified credentials",
+                                                "subtitle":  "Open any credential to view or download its PDF preview directly inside the page.",
+                                                "viewPdf":  "View PDF",
+                                                "downloadPdf":  "Download PDF",
+                                                "closePdf":  "Close viewer",
+                                                "previewNotice":  "Local PDF credential dossier preview ready to be swapped with the official issuer PDF inside /public/certificates/."
+                                            },
+                  "musicSection":  {
+                                       "eyebrow":  "04. Creative side",
+                                       "title":  "EuroWave Nights \u0026 Late Passenger",
+                                       "body":  "Away from the code editor, I produce electronic music as Late Passenger inside EuroWave Nights — a retro pixel-art, neon-lit, lo-fi nocturnal universe.",
+                                       "status":  "Music portfolio currently under construction",
+                                       "cta":  "Visit EuroWave Nights"
+                                   }
+              }
+}

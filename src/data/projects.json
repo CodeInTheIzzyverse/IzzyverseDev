@@ -1,0 +1,340 @@
+[
+  {
+    "id": "lectuaria",
+    "slug": "lectuaria",
+    "featured": true,
+    "status": "paused",
+    "year": "2025",
+    "title": {
+      "es": "Lectuaria",
+      "en": "Lectuaria"
+    },
+    "kicker": {
+      "es": "SPA React 19 · REST + HATEOAS",
+      "en": "React 19 SPA · REST + HATEOAS"
+    },
+    "summary": {
+      "es": "Plataforma social-bibliotecaria de fomento a la lectura en Medellín para lectores y bibliotecarios.",
+      "en": "Social-library platform for reading promotion in Medellín designed for readers and librarians."
+    },
+    "description": {
+      "es": "Lectuaria es una SPA desarrollada con React 19 para lectores y bibliotecarios en Medellín. Desarrollé la base de datos, el backend completo y la mayor parte del frontend junto a dos compañeros. Permite gestionar libros, reseñas, listas de lectura e inventarios mediante contratos REST + HATEOAS, con un backend en arquitectura por capas que aplica patrones como Builder, Factory Method, Observer y Strategy.",
+      "en": "Lectuaria is a React 19 SPA built for readers and librarians in Medellín. I built the database, the entire backend, and the majority of the frontend alongside two teammates. It enables book, review, reading list, and inventory management via REST + HATEOAS contracts, backed by a layered architecture applying Builder, Factory Method, Observer, and Strategy patterns."
+    },
+    "architectureHighlights": [
+      {
+        "es": "Contrato REST + HATEOAS con navegación dinámica de recursos y documentación en Swagger",
+        "en": "REST + HATEOAS contract with hypermedia resource navigation and Swagger documentation"
+      },
+      {
+        "es": "Backend en Java y Spring Boot con arquitectura por capas (Builder, Factory Method, Observer y Strategy)",
+        "en": "Java & Spring Boot layered backend applying Builder, Factory Method, Observer, and Strategy"
+      },
+      {
+        "es": "Despliegue desacoplado: frontend en Vercel, backend en Render y PostgreSQL en Supabase con CI/CD en Azure DevOps",
+        "en": "Decoupled deployment: frontend on Vercel, backend on Render, and PostgreSQL on Supabase with Azure DevOps CI/CD"
+      }
+    ],
+    "deploymentNote": {
+      "es": "Aviso de base de datos pausada (Supabase gratuito): la base de datos en Supabase tuvo que desactivarse por límites del plan gratuito, por lo que el servidor backend actualmente no responde y las secciones dinámicas de la web mostrarán errores al cargar. El código completo del frontend y backend permanece disponible en los repositorios.",
+      "en": "Paused database notice (Supabase free tier): the Supabase database had to be deactivated due to free-tier limits, so the backend server is currently offline and dynamic sections in the live app will show loading errors. Full frontend and backend source code remains available in the repositories."
+    },
+    "stack": [
+      "React",
+      "TypeScript",
+      "Sass",
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Supabase",
+      "Swagger",
+      "Azure DevOps",
+      "Vercel",
+      "Render"
+    ],
+    "proofTypes": ["demo", "docs", "api"],
+    "imagePath": "/projects/lectuaria.png",
+    "liveUrl": "https://lectuaria.vercel.app/",
+    "accent": "teal",
+    "visualVariant": "lectuaria",
+    "serviceLinks": [
+      {
+        "id": "lectuaria-backend-live",
+        "label": {
+          "es": "API Backend (Render)",
+          "en": "Backend API (Render)"
+        },
+        "href": "https://lectuaria-backend.onrender.com",
+        "kind": "api"
+      }
+    ],
+    "repos": [
+      {
+        "id": "lectuaria-front",
+        "label": {
+          "es": "Repositorio Frontend",
+          "en": "Frontend Repository"
+        },
+        "href": "https://github.com/Isa-Bedoya-UdeA/Lectuaria-fronted",
+        "kind": "frontend"
+      },
+      {
+        "id": "lectuaria-back",
+        "label": {
+          "es": "Repositorio Backend",
+          "en": "Backend Repository"
+        },
+        "href": "https://github.com/Isa-Bedoya-UdeA/Lectuaria-backend",
+        "kind": "backend"
+      }
+    ]
+  },
+  {
+    "id": "service-booking",
+    "slug": "reservas-ms",
+    "featured": true,
+    "status": "shipped",
+    "year": "2025",
+    "title": {
+      "es": "Plataforma de Reservas de Servicios",
+      "en": "Service Booking Platform"
+    },
+    "kicker": {
+      "es": "Microservicios Backend & DB · Fábrica Escuela",
+      "en": "Backend & DB Microservices · Fábrica Escuela"
+    },
+    "summary": {
+      "es": "Arquitectura backend de 4 microservicios y bases de datos para gestión de reservas, prestadores, empleados y horarios.",
+      "en": "Backend architecture of 4 microservices and databases for service bookings, providers, staff, and schedules."
+    },
+    "description": {
+      "es": "Proyecto de Fábrica Escuela en el que desarrollé el backend y el modelado de base de datos de los 4 microservicios independientes (Auth, Catalog, Schedule y Reservation). Permite registrar usuarios y prestadores, crear servicios, gestionar empleados y horarios, y solicitar citas con el especialista deseado. Construido con Java, Spring Boot, PostgreSQL, Docker, Kubernetes, Azure DevOps y SonarCloud.",
+      "en": "Fábrica Escuela project where I built the backend and database design for all 4 independent microservices (Auth, Catalog, Schedule, and Reservation). It supports user and provider registration, service catalogs, employee schedules, and specialist appointment booking. Built with Java, Spring Boot, PostgreSQL, Docker, Kubernetes, Azure DevOps, and SonarCloud."
+    },
+    "architectureHighlights": [
+      {
+        "es": "4 microservicios desacoplados desarrollados por mí (Backend + DB): Auth, Catalog, Schedule y Reservation en Java y Spring Boot",
+        "en": "4 decoupled microservices built end-to-end (Backend + DB): Auth, Catalog, Schedule, and Reservation in Java & Spring Boot"
+      },
+      {
+        "es": "Contenerización con Docker, orquestación en Kubernetes y pipelines CI/CD en Azure DevOps + SonarCloud",
+        "en": "Containerized with Docker, orchestrated on Kubernetes, and automated with Azure DevOps CI/CD + SonarCloud"
+      },
+      {
+        "es": "Documentación de contratos con Swagger/Postman y persistencia en PostgreSQL sobre Supabase",
+        "en": "Contract documentation with Swagger/Postman and PostgreSQL persistence on Supabase"
+      }
+    ],
+    "deploymentNote": {
+      "es": "Aviso de servidor gratuito (Render): los 4 microservicios están desplegados en el plan gratuito de Render y entran en suspensión tras inactividad, por lo que pueden tardar ~30–60 segundos en despertar al abrirlos.",
+      "en": "Free-tier notice (Render): all 4 microservices are hosted on Render's free tier and sleep after inactivity, so they may take ~30–60 seconds to wake up on first request."
+    },
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Supabase",
+      "Docker",
+      "Kubernetes",
+      "Swagger",
+      "Azure DevOps",
+      "SonarCloud",
+      "Postman",
+      "Render"
+    ],
+    "proofTypes": ["docs", "api"],
+    "imagePath": "/projects/reservas-ms.png",
+    "accent": "blue",
+    "visualVariant": "booking",
+    "serviceLinks": [
+      {
+        "id": "booking-auth-live",
+        "label": { "es": "Auth API (Render)", "en": "Auth API (Render)" },
+        "href": "https://reservas-ms-auth-service.onrender.com",
+        "kind": "api"
+      },
+      {
+        "id": "booking-catalog-live",
+        "label": { "es": "Catalog API (Render)", "en": "Catalog API (Render)" },
+        "href": "https://reservas-ms-catalog-service.onrender.com",
+        "kind": "api"
+      },
+      {
+        "id": "booking-schedule-live",
+        "label": { "es": "Schedule API (Render)", "en": "Schedule API (Render)" },
+        "href": "https://reservas-ms-schedule-service.onrender.com",
+        "kind": "api"
+      },
+      {
+        "id": "booking-reservation-live",
+        "label": { "es": "Reservation API (Render)", "en": "Reservation API (Render)" },
+        "href": "https://reservas-ms-reservation-service.onrender.com",
+        "kind": "api"
+      }
+    ],
+    "repos": [
+      {
+        "id": "booking-auth",
+        "label": { "es": "Repo Auth Service", "en": "Auth Service Repo" },
+        "href": "https://github.com/Isa-Bedoya-UdeA/Reservas-MS-Auth-Service",
+        "kind": "backend"
+      },
+      {
+        "id": "booking-catalog",
+        "label": { "es": "Repo Catalog Service", "en": "Catalog Service Repo" },
+        "href": "https://github.com/Isa-Bedoya-UdeA/Reservas-MS-Catalog-Service",
+        "kind": "backend"
+      },
+      {
+        "id": "booking-schedule",
+        "label": { "es": "Repo Schedule Service", "en": "Schedule Service Repo" },
+        "href": "https://github.com/Isa-Bedoya-UdeA/Reservas-MS-Schedule-Service",
+        "kind": "backend"
+      },
+      {
+        "id": "booking-reservation",
+        "label": { "es": "Repo Reservation Service", "en": "Reservation Service Repo" },
+        "href": "https://github.com/Isa-Bedoya-UdeA/Reservas-MS-Reservation-Service",
+        "kind": "backend"
+      }
+    ]
+  },
+  {
+    "id": "armoniq",
+    "slug": "armoniq",
+    "featured": true,
+    "status": "shipped",
+    "year": "2026",
+    "title": {
+      "es": "Armoniq",
+      "en": "Armoniq"
+    },
+    "kicker": {
+      "es": "E-commerce Full Stack · 3 Repos",
+      "en": "Full Stack E-commerce · 3 Repos"
+    },
+    "summary": {
+      "es": "E-commerce ficticio de instrumentos musicales con storefront, panel admin y API REST HATEOAS segura en NestJS y MongoDB Atlas.",
+      "en": "Fictional music store e-commerce spanning a customer storefront, admin panel, and security-focused NestJS + MongoDB Atlas REST HATEOAS API."
+    },
+    "description": {
+      "es": "Plataforma e-commerce full-stack lista para producción para una tienda ficticia de instrumentos musicales, equipos de estudio y accesorios. Se divide en tres repositorios independientes: Armoniq API (NestJS, TypeScript, MongoDB Atlas, REST HATEOAS, Swagger, JWT con rotación en cookies HTTP-only, Argon2 y testing con Vitest/Testcontainers/Supertest en Render); Armoniq Storefront (Next.js, React, TypeScript, SCSS, TanStack Query, pagos de prueba con Wompi Sandbox y Playwright E2E en Vercel); y Armoniq Admin (panel administrativo en Next.js, TypeScript, SCSS y Cloudinary en Vercel).",
+      "en": "Production-ready full-stack e-commerce platform for a fictional music store offering instruments, studio equipment, and accessories. Engineered across three independent repositories: Armoniq API (NestJS, TypeScript, MongoDB Atlas, REST HATEOAS, Swagger, rotating JWT HTTP-only cookies, Argon2, and Vitest/Testcontainers/Supertest on Render); Armoniq Storefront (Next.js, React, TypeScript, SCSS, TanStack Query, Wompi Sandbox checkout, and Playwright E2E on Vercel); and Armoniq Admin (Next.js, TypeScript, SCSS, and Cloudinary media management on Vercel)."
+    },
+    "architectureHighlights": [
+      {
+        "es": "API NestJS + MongoDB Atlas con seguridad por defecto: JWT con rotación en cookies HTTP-only, Argon2, Helmet, rate limiting y Swagger UI",
+        "en": "Security-first NestJS + MongoDB Atlas API with rotating HTTP-only JWT cookies, Argon2, Helmet, rate limiting, and Swagger UI"
+      },
+      {
+        "es": "Storefront en Next.js + SCSS + TanStack Query con catálogo, filtros, reseñas, carrito, checkout Wompi Sandbox y tests Playwright E2E",
+        "en": "Next.js + SCSS + TanStack Query storefront with catalog, filters, reviews, cart, Wompi Sandbox checkout, and Playwright E2E tests"
+      },
+      {
+        "es": "Panel Admin en Next.js + Cloudinary para CRUD de productos, pedidos, usuarios, blog, banners, slides y CI/CD con GitHub Actions + SonarCloud",
+        "en": "Next.js + Cloudinary admin panel for products, orders, users, blog, banners, slides CRUD, plus GitHub Actions CI/CD & SonarCloud"
+      }
+    ],
+    "deploymentNote": {
+      "es": "Aviso de servidor gratuito (Render): la API de Armoniq está desplegada en Render gratuito, por lo que la primera petición tras inactividad puede tardar unos segundos mientras despierta.",
+      "en": "Free-tier notice (Render): Armoniq API runs on Render's free tier, so the first request after inactivity may take a few seconds to wake up."
+    },
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "SCSS",
+      "NestJS",
+      "MongoDB",
+      "Swagger",
+      "GitHub Actions",
+      "SonarCloud",
+      "Vercel",
+      "Render"
+    ],
+    "proofTypes": ["demo", "api", "docs"],
+    "imagePath": "/projects/armoniq.png",
+    "liveUrl": "https://armoniq-store.vercel.app/",
+    "adminUrl": "https://armoniq-admin.vercel.app/",
+    "accent": "violet",
+    "visualVariant": "armoniq",
+    "serviceLinks": [
+      {
+        "id": "armoniq-api-docs",
+        "label": { "es": "Swagger API Docs", "en": "Swagger API Docs" },
+        "href": "https://armoniq-api.onrender.com/docs",
+        "kind": "api"
+      }
+    ],
+    "repos": [
+      {
+        "id": "armoniq-storefront-repo",
+        "label": { "es": "Repo Storefront", "en": "Storefront Repo" },
+        "href": "https://github.com/CodeInTheIzzyverse/Armoniq-storefront",
+        "kind": "storefront"
+      },
+      {
+        "id": "armoniq-admin-repo",
+        "label": { "es": "Repo Admin", "en": "Admin Repo" },
+        "href": "https://github.com/CodeInTheIzzyverse/Armoniq-admin",
+        "kind": "admin"
+      },
+      {
+        "id": "armoniq-api-repo",
+        "label": { "es": "Repo API", "en": "API Repo" },
+        "href": "https://github.com/CodeInTheIzzyverse/Armoniq-api",
+        "kind": "api"
+      }
+    ]
+  },
+  {
+    "id": "eurowave-nights",
+    "slug": "eurowave-nights",
+    "featured": true,
+    "status": "building",
+    "year": "2026",
+    "title": {
+      "es": "EuroWave Nights",
+      "en": "EuroWave Nights"
+    },
+    "kicker": {
+      "es": "Universo Musical · En construcción",
+      "en": "Music Universe · In Progress"
+    },
+    "summary": {
+      "es": "Proyecto creativo y portafolio musical de Late Passenger con estética retro, pixel art, luces neón y sonido lo-fi.",
+      "en": "Creative world and upcoming music portfolio for Late Passenger blending retro pixel art, neon atmosphere, and lo-fi soundscapes."
+    },
+    "description": {
+      "es": "EuroWave Nights es el universo visual y sonoro donde doy vida a Late Passenger, mi personaje musical anónimo. Combina estética retro, pixel art nocturno, iluminación neón y atmósferas lo-fi. Actualmente el portal musical está en construcción como un espacio complementario al portafolio de ingeniería.",
+      "en": "EuroWave Nights is the audio-visual universe behind Late Passenger, my anonymous music production persona. It blends retro pixel art, late-night neon palettes, and lo-fi electronic textures. The dedicated music portfolio is currently under construction alongside my engineering work."
+    },
+    "architectureHighlights": [
+      {
+        "es": "Identidad narrativa retro y pixel art alineada al personaje Late Passenger",
+        "en": "Retro pixel-art worldbuilding crafted around Late Passenger"
+      },
+      {
+        "es": "Despliegue continuo en Vercel como laboratorio creativo independiente",
+        "en": "Deployed on Vercel as an independent creative audio-visual lab"
+      }
+    ],
+    "stack": ["Next.js", "TypeScript", "Figma"],
+    "proofTypes": ["demo"],
+    "imagePath": "/projects/eurowave-nights.png",
+    "liveUrl": "https://eurowave-nights.vercel.app/",
+    "accent": "violet",
+    "visualVariant": "eurowave",
+    "repos": [
+      {
+        "id": "eurowave-github",
+        "label": {
+          "es": "Repositorio GitHub",
+          "en": "GitHub Repository"
+        },
+        "href": "https://github.com/CodeInTheIzzyverse/EuroWaveNights",
+        "kind": "frontend"
+      }
+    ]
+  }
+]

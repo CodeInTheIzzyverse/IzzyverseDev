@@ -1,0 +1,50 @@
+﻿{
+    "home":  {
+                 "kicker":  "Medellín, Colombia · Disponible para contratación, freelance y prácticas",
+                 "headline":  "Ingeniera Full-Stack",
+                 "subheading":  "Soy Isabela Bedoya Gaviria. Construyo interfaces rápidas y accesibles en frontend, junto con APIs limpias, bases de datos sólidas y despliegues en la nube.",
+                 "primaryCta":  "Explorar proyectos",
+                 "secondaryCta":  "Contactar",
+                 "playGameCta":  "Jugar Scouter Run",
+                 "avatarHintDesktop":  "Mueve el cursor · Arrastra para rotar",
+                 "avatarHintMobile":  "Desliza con el dedo para rotar",
+                 "avatarReset":  "Centrar",
+                 "metrics":  {
+                                 "stackLabel":  "Tecnologías clave",
+                                 "stackValue":  "19+",
+                                 "projectsLabel":  "Proyectos destacados",
+                                 "projectsValue":  "4",
+                                 "certsLabel":  "Certificaciones",
+                                 "certsValue":  "5",
+                                 "semesterLabel":  "UdeA · Sistemas",
+                                 "semesterValue":  "9.º sem"
+                             },
+                 "stackSection":  {
+                                      "eyebrow":  "01. Arsenal técnico",
+                                      "title":  "Stack principal filtrado",
+                                      "subtitle":  "Herramientas que uso a diario para pasar del modelado de datos al despliegue continuo.",
+                                      "filters":  {
+                                                      "all":  "Todo",
+                                                      "languages":  "Lenguajes",
+                                                      "frameworks":  "Frameworks",
+                                                      "databases":  "Bases de datos",
+                                                      "cloud":  "Cloud",
+                                                      "tools":  "Herramientas"
+                                                  }
+                                  },
+                 "projectsSection":  {
+                                         "eyebrow":  "02. Selección destacada",
+                                         "title":  "Proyectos que cuentan una historia",
+                                         "subtitle":  "Arquitecturas por capas, microservicios y e-commerce modular con foco en calidad y mantenibilidad.",
+                                         "viewAll":  "Ver catálogo completo",
+                                         "viewDetails":  "Ver ficha y repos"
+                                     },
+                 "ctaSection":  {
+                                    "eyebrow":  "03. Siguiente nivel",
+                                    "title":  "¿Construimos tu próximo producto?",
+                                    "subtitle":  "Abierta a roles junior/semi-senior, semestre de industria, colaboraciones técnicas y proyectos freelance bien definidos.",
+                                    "primaryButton":  "Iniciar conversación",
+                                    "secondaryButton":  "Copiar correo"
+                                }
+             }
+}

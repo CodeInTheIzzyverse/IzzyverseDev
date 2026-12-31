@@ -1,0 +1,92 @@
+﻿{
+    "metadata":  {
+                     "title":  "Izzyverse.dev — Isabela Bedoya Gaviria | Full Stack Engineer",
+                     "description":  "Portafolio de Isabela Bedoya Gaviria (Izzyverse.dev), ingeniera full stack en Medellín. Proyectos en React, Next.js, NestJS y Spring Boot.",
+                     "projectsTitle":  "Proyectos — Izzyverse.dev",
+                     "projectsDescription":  "Explora proyectos full stack filtrables por stack o prueba rápida: Lectuaria, Reservas por Microservicios, Armoniq y EuroWave Nights.",
+                     "aboutTitle":  "Sobre mí — Izzyverse.dev",
+                     "aboutDescription":  "Experiencia en KeyvanTI, formación en Universidad de Antioquia y CENSA, certificaciones técnicas con PDF y EuroWave Nights.",
+                     "contactTitle":  "Contacto — Izzyverse.dev",
+                     "contactDescription":  "Conecta con Isabela Bedoya Gaviria para contratación, prácticas laborales, proyectos freelance o colaboraciones técnicas.",
+                     "gameTitle":  "Scouter Run — Izzyverse.dev",
+                     "gameDescription":  "Ayuda al pingüino con scouter a esquivar bugs, rocas de hielo y drones árticos en este minijuego retro.",
+                     "linksTitle":  "Enlaces — Izzyverse.dev",
+                     "linksDescription":  "Todos los enlaces oficiales de Isabela Bedoya Gaviria (Izzyverse.dev): WhatsApp, correo, GitHub, LinkedIn, redes sociales, Ko-fi y EuroWave Nights."
+                 },
+    "nav":  {
+                "home":  "Inicio",
+                "projects":  "Proyectos",
+                "about":  "Sobre mí",
+                "contact":  "Contacto",
+                "links":  "Enlaces",
+                "menu":  "Menú",
+                "close":  "Cerrar",
+                "cta":  "Hablemos",
+                "languageLabel":  "Cambiar idioma",
+                "mobileNavLabel":  "Navegación principal",
+                "skipToContent":  "Saltar al contenido"
+            },
+    "footer":  {
+                   "tagline":  "Ingeniería full stack desde Medellín, Colombia.",
+                   "quickLinks":  "Navegación",
+                   "connect":  "Conectar",
+                   "privacy":  "Aviso de privacidad y datos",
+                   "rights":  "Código bajo licencia MIT · Izzyverse.dev"
+               },
+    "legal":  {
+                  "title":  "Privacidad y uso de datos",
+                  "close":  "Entendido",
+                  "sections":  [
+                                   {
+                                       "heading":  "Cookies y analítica",
+                                       "body":  "Este portafolio no utiliza cookies publicitarias, píxeles de seguimiento ni herramientas invasivas de analítica de terceros."
+                                   },
+                                   {
+                                       "heading":  "Almacenamiento local",
+                                       "body":  "Solo se usa localStorage de tu navegador para guardar tu puntuación máxima en los minijuegos de las páginas de error y 404. No sale de tu dispositivo."
+                                   },
+                                   {
+                                       "heading":  "Formulario de contacto",
+                                       "body":  "El formulario valida tus datos localmente en el navegador y prepara un correo hacia tu cliente de email preferido. Ningún mensaje se vende ni se comparte con terceros."
+                                   },
+                                   {
+                                       "heading":  "Licencia del código",
+                                       "body":  "La estructura y componentes propios del portafolio están documentados bajo licencia MIT. La identidad visual del pingüino con scouter pertenece a Izzyverse.dev."
+                                   }
+                               ]
+              },
+    "states":  {
+                   "loadingLabel":  "Cargando sector del universo Izzyverse...",
+                   "loadingTip":  "Toca un bloque voxel mientras carga la vista",
+                   "loadingClicks":  "Bloques activados: {count}",
+                   "notFound":  {
+                                    "code":  "404",
+                                    "title":  "Ruta fuera del mapa",
+                                    "subtitle":  "El pingüino revisó con el scouter y esta página no existe. Esquiva rocas, bugs y drones mientras decides a dónde volver.",
+                                    "homeCta":  "Volver al inicio",
+                                    "projectsCta":  "Ver proyectos",
+                                    "gameTitle":  "Scouter Run",
+                                    "gameHint":  "Pulsa Espacio o toca para saltar",
+                                    "start":  "Jugar",
+                                    "restart":  "Reintentar",
+                                    "score":  "Puntos",
+                                    "best":  "Récord",
+                                    "gameOver":  "¡Atrapaste un obstáculo!"
+                                },
+                   "error":  {
+                                 "code":  "500",
+                                 "title":  "Anomalía inesperada",
+                                 "subtitle":  "Algo falló en esta pantalla. Puedes reintentar o aplastar algunos bugs voxel para liberar tensión.",
+                                 "retry":  "Reintentar",
+                                 "homeCta":  "Ir al inicio",
+                                 "gameTitle":  "Bug Squasher",
+                                 "gameHint":  "Toca los bugs antes de que se escondan",
+                                 "start":  "Iniciar ronda",
+                                 "restart":  "Otra ronda",
+                                 "score":  "Aplastados",
+                                 "timeLeft":  "Tiempo",
+                                 "best":  "Récord",
+                                 "done":  "¡Sector despejado!"
+                             }
+               }
+}

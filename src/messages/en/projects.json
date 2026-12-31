@@ -1,0 +1,36 @@
+﻿{
+    "projects":  {
+                     "eyebrow":  "Engineering catalog",
+                     "title":  "Projects \u0026 quick proofs",
+                     "subtitle":  "Filter by technology or proof type (live demo, architecture spec, or backend API). Click any card to inspect architecture notes and links.",
+                     "filterByStack":  "By stack",
+                     "filterByProof":  "Quick proof",
+                     "allStacks":  "All stack",
+                     "proofFilters":  {
+                                          "all":  "All",
+                                          "demo":  "Live Demo",
+                                          "docs":  "Docs / Spec",
+                                          "api":  "Backend / API"
+                                      },
+                     "resetFilters":  "Reset filters",
+                     "emptyTitle":  "No projects match these filters",
+                     "emptyDescription":  "Try adjusting the technology filter or switching the quick-proof selection.",
+                     "status":  {
+                                    "shipped":  "Completed",
+                                    "active":  "Active",
+                                    "building":  "In progress",
+                                    "paused":  "Completed · DB paused"
+                                },
+                     "modal":  {
+                                   "overview":  "Overview",
+                                   "architecture":  "Architecture \u0026 patterns",
+                                   "stack":  "Tech stack",
+                                   "links":  "Links \u0026 repositories",
+                                   "close":  "Close modal",
+                                   "liveDemo":  "Open live demo",
+                                   "adminPanel":  "Open admin panel",
+                                   "repoNote":  "Source links point directly to verified official profiles and live deployments."
+                               },
+                     "resultsCount":  "{count, plural, one {# project} other {# projects}}"
+                 }
+}

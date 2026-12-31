@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-bg: #0A0A0F;
+  --color-surface: #121922;
+  --color-card: #1A2430;
+  --color-line: #223040;
+  --color-brand-teal: #2DD4BF;
+  --color-brand-blue: #71B3FF;
+  --color-brand-violet: #7754F5;
+  --color-ink-primary: #F5F7FA;
+  --color-ink-secondary: #A7B3C2;
+  --color-ink-disabled: #3D4568;
+  --color-status-success: #2DD4BF;
+  --color-status-info: #71B3FF;
+  --color-status-warning: #FFC857;
+  --color-status-error: #FF5D73;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0A0A0F;
+    color: #F5F7FA;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #0A0A0F;
+    color: #F5F7FA;
+    font-family: var(--font-inter), system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-space-grotesk), system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: rgba(45, 212, 191, 0.28);
+    color: #F5F7FA;
+  }
+}
+
+/* Soft Mesh Gradient surfaces used sparingly for atmospheric depth */
+.mesh-hero {
+  background-image:
+    radial-gradient(ellipse 55% 45% at 18% 22%, rgba(119, 84, 245, 0.16), transparent 65%),
+    radial-gradient(ellipse 48% 42% at 80% 18%, rgba(113, 179, 255, 0.14), transparent 65%),
+    radial-gradient(ellipse 45% 40% at 62% 78%, rgba(45, 212, 191, 0.12), transparent 68%);
+}
+
+.mesh-cta {
+  background-image:
+    radial-gradient(ellipse 60% 60% at 12% 30%, rgba(45, 212, 191, 0.15), transparent 65%),
+    radial-gradient(ellipse 55% 65% at 88% 72%, rgba(119, 84, 245, 0.18), transparent 65%),
+    radial-gradient(ellipse 42% 45% at 52% 20%, rgba(113, 179, 255, 0.11), transparent 70%);
+}
+
+.mesh-eurowave {
+  background-image:
+    radial-gradient(ellipse 55% 55% at 20% 20%, rgba(119, 84, 245, 0.24), transparent 65%),
+    radial-gradient(ellipse 50% 50% at 82% 80%, rgba(45, 212, 191, 0.16), transparent 65%),
+    radial-gradient(ellipse 40% 40% at 68% 25%, rgba(113, 179, 255, 0.15), transparent 70%);
+}
+
+/* Crisp subtle voxel dot grid background */
+.voxel-grid-bg {
+  background-image: radial-gradient(rgba(113, 179, 255, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Hide default cursor only when the custom desktop pointer is actively mounted */
+@media (hover: hover) and (pointer: fine) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [role="button"] {
+    cursor: none;
+  }
+}
+
+/* Shimmer animation for skeleton loading states */
+@keyframes izzy-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.skeleton-shimmer {
+  position: relative;
+  overflow: hidden;
+  background-color: #1A2430;
+}
+
+.skeleton-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(113, 179, 255, 0.08),
+    transparent
+  );
+  animation: izzy-shimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer::after {
+    animation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
