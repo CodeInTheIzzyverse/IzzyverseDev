@@ -235,10 +235,10 @@ export const VoxelPenguinCanvas = ({
       penguin.headGroup.rotation.x = pointerCurrent.y * 0.22;
       penguin.headGroup.rotation.z = -pointerCurrent.x * 0.06;
 
-      // Flipper breathing motion
-      const flap = Math.sin(elapsed * 2.1) * 0.07 * motionScale;
-      penguin.leftWing.rotation.z = 0.12 + flap;
-      penguin.rightWing.rotation.z = -0.12 - flap;
+      // Flipper breathing motion (angled outward from torso)
+      const flap = Math.sin(elapsed * 2.1) * 0.08 * motionScale;
+      penguin.leftWing.rotation.z = -0.24 - flap;
+      penguin.rightWing.rotation.z = 0.24 + flap;
 
       // Orbiting voxel blocks float gently around the mascot
       penguin.orbitCubes.forEach((cube, index) => {

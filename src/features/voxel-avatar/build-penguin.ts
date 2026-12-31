@@ -171,17 +171,23 @@ export const buildVoxelPenguin = (isSoftwareGl: boolean): VoxelPenguinRig => {
   addBlock(bodyGroup, 2.1, 0.9, 2.4, -1.9, -3.65, 1.2, beakMat, geometries);
   addBlock(bodyGroup, 2.1, 0.9, 2.4, 1.9, -3.65, 1.2, beakMat, geometries);
 
-  // Articulated voxel wings / flippers
+  // Articulated voxel wings / flippers (attached right at torso shoulders in VOXEL units)
+  const flipperHighlightMat = registerMat(
+    new THREE.MeshStandardMaterial({ color: 0x2c3e52, roughness: 0.55, metalness: 0.14 }),
+  );
+
   const leftWing = new THREE.Group();
-  leftWing.position.set(-3.9, 1.5, 0);
-  addBlock(leftWing, 1.2, 4.8, 3.0, -0.45, -1.6, 0, navyMat, geometries);
-  addBlock(leftWing, 0.5, 3.2, 1.8, -0.95, -1.9, 0.1, slateTrimMat, geometries);
+  leftWing.position.set(-3.65 * VOXEL, 1.75 * VOXEL, 0.15 * VOXEL);
+  addBlock(leftWing, 1.35, 4.4, 3.2, -0.65, -1.9, 0, navyMat, geometries);
+  addBlock(leftWing, 1.1, 1.2, 2.5, -0.75, -4.3, 0.15, navyMat, geometries);
+  addBlock(leftWing, 0.45, 3.4, 2.0, -1.35, -2.1, 0.15, flipperHighlightMat, geometries);
   bodyGroup.add(leftWing);
 
   const rightWing = new THREE.Group();
-  rightWing.position.set(3.9, 1.5, 0);
-  addBlock(rightWing, 1.2, 4.8, 3.0, 0.45, -1.6, 0, navyMat, geometries);
-  addBlock(rightWing, 0.5, 3.2, 1.8, 0.95, -1.9, 0.1, slateTrimMat, geometries);
+  rightWing.position.set(3.65 * VOXEL, 1.75 * VOXEL, 0.15 * VOXEL);
+  addBlock(rightWing, 1.35, 4.4, 3.2, 0.65, -1.9, 0, navyMat, geometries);
+  addBlock(rightWing, 1.1, 1.2, 2.5, 0.75, -4.3, 0.15, navyMat, geometries);
+  addBlock(rightWing, 0.45, 3.4, 2.0, 1.35, -2.1, 0.15, flipperHighlightMat, geometries);
   bodyGroup.add(rightWing);
 
   root.add(bodyGroup);
